@@ -1,0 +1,14 @@
+# données et modèles : jamais dans Git
+data/*
+!data/.gitkeep
+*.zip
+*.pt
+*.pth
+# secrets
+.env
+kaggle.json
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
