@@ -1,0 +1,135 @@
+path,category,label,pred,score
+paper/2629.jpg,Normal paper,paper,paper,0.9965967535972595
+paper/1069.jpg,Normal paper,paper,paper,0.7524121999740601
+paper/157.jpg,Paper bag,paper,paper,0.7187634706497192
+paper/2723.jpg,Magazine paper,paper,cardboard,0.7575199604034424
+paper/2821.jpg,Normal paper,paper,cardboard,0.5541966557502747
+paper/1660.jpg,Normal paper,paper,metal,0.8468739986419678
+paper/1982.jpg,Wrapping paper,paper,paper,0.41410791873931885
+paper/1424.jpg,Normal paper,paper,paper,0.4726255238056183
+paper/2177.jpg,Normal paper,paper,paper,0.5132580995559692
+paper/2120.jpg,Normal paper,paper,cardboard,0.4887727200984955
+paper/3395.jpg,Paper bag,paper,cardboard,0.7937554717063904
+paper/2186.jpg,Paper bag,paper,cardboard,0.626059353351593
+paper/2775.jpg,Normal paper,paper,paper,0.8908444046974182
+paper/1428.jpg,Wrapping paper,paper,cardboard,0.5657954812049866
+paper/3989.jpg,Normal paper,paper,cardboard,0.6350595355033875
+paper/4181.jpg,Normal paper,paper,paper,0.4253954291343689
+paper/3475.jpg,Paper bag,paper,trash,0.524368405342102
+paper/2208.jpg,Normal paper,paper,paper,0.9094339609146118
+paper/3240.jpg,Normal paper,paper,cardboard,0.678034782409668
+paper/3023.jpg,Normal paper,paper,metal,0.47573432326316833
+paper/2984.jpg,Normal paper,paper,paper,0.9956062436103821
+glass/4119.jpg,Glass bottle,glass,metal,0.4724503457546234
+glass/383.jpg,Glass cup,glass,plastic,0.9313490986824036
+glass/4068.jpg,Glass bottle,glass,glass,0.49740859866142273
+glass/4254.jpg,Glass bottle,glass,cardboard,0.5844517350196838
+glass/3007.jpg,Glass bottle,glass,metal,0.8040190935134888
+glass/3288.jpg,Glass bottle,glass,plastic,0.6136605143547058
+glass/1779.jpg,Broken glass,glass,paper,0.6963456273078918
+glass/4683.jpg,Glass bottle,glass,metal,0.9436765313148499
+glass/2986.jpg,Glass bottle,glass,cardboard,0.7776091694831848
+glass/4271.jpg,Glass bottle,glass,metal,0.8466007709503174
+glass/71.jpg,Glass bottle,glass,metal,0.8998011946678162
+glass/2513.jpg,Glass bottle,glass,glass,0.9830620288848877
+glass/24.jpg,Glass bottle,glass,paper,0.9382283687591553
+glass/2354.jpg,Glass bottle,glass,plastic,0.698924720287323
+glass/1944.jpg,Broken glass,glass,paper,0.46099793910980225
+glass/3103.jpg,Glass bottle,glass,paper,0.8596891164779663
+glass/4776.jpg,Glass bottle,glass,metal,0.8874374628067017
+glass/199.jpg,Glass cup,glass,metal,0.726420521736145
+glass/4599.jpg,Glass bottle,glass,metal,0.7299911975860596
+glass/1760.jpg,Glass bottle,glass,metal,0.6577066779136658
+glass/416.jpg,Glass bottle,glass,glass,0.6486245393753052
+glass/159.jpg,Glass jar,glass,glass,0.9848677515983582
+glass/2245.jpg,Glass bottle,glass,metal,0.7970827221870422
+cardboard/2991.jpg,Corrugated carton,cardboard,paper,0.653915286064148
+cardboard/1104.jpg,Other carton,cardboard,cardboard,0.6258648037910461
+cardboard/2.jpg,Meal carton,cardboard,cardboard,0.9875718355178833
+cardboard/704.jpg,Corrugated carton,cardboard,cardboard,0.9730037450790405
+cardboard/2516.jpg,Other carton,cardboard,paper,0.8457903861999512
+cardboard/2346.jpg,Other carton,cardboard,paper,0.9505956172943115
+cardboard/769.jpg,Other carton,cardboard,paper,0.9543254971504211
+cardboard/801.jpg,Other carton,cardboard,paper,0.7938693761825562
+cardboard/1438.jpg,Other carton,cardboard,paper,0.7631340026855469
+cardboard/201.jpg,Corrugated carton,cardboard,paper,0.9955874681472778
+cardboard/717.jpg,Pizza box,cardboard,cardboard,0.878211498260498
+cardboard/2385.jpg,Meal carton,cardboard,paper,0.810286819934845
+cardboard/2865.jpg,Corrugated carton,cardboard,cardboard,0.9280052781105042
+cardboard/1732.jpg,Other carton,cardboard,cardboard,0.9971761703491211
+cardboard/2565.jpg,Other carton,cardboard,plastic,0.2711285650730133
+cardboard/724.jpg,Corrugated carton,cardboard,paper,0.8505726456642151
+cardboard/3846.jpg,Other carton,cardboard,cardboard,0.6352137923240662
+cardboard/635.jpg,Other carton,cardboard,paper,0.6394575834274292
+cardboard/1729.jpg,Other carton,cardboard,paper,0.6655904650688171
+cardboard/166.jpg,Other carton,cardboard,paper,0.9886630177497864
+trash/3947.jpg,Styrofoam piece,trash,paper,0.4823022186756134
+trash/2946.jpg,Styrofoam piece,trash,cardboard,0.3489585518836975
+trash/1705.jpg,Cigarette,trash,cardboard,0.8745982646942139
+trash/2952.jpg,Styrofoam piece,trash,paper,0.6091100573539734
+trash/3718.jpg,Foam food container,trash,paper,0.5591391921043396
+trash/1457.jpg,Cigarette,trash,paper,0.9676367044448853
+trash/1443.jpg,Cigarette,trash,metal,0.461510568857193
+trash/2314.jpg,Crisp packet,trash,paper,0.7523926496505737
+trash/887.jpg,Cigarette,trash,metal,0.7272466421127319
+trash/137.jpg,Crisp packet,trash,paper,0.7423851490020752
+trash/2961.jpg,Styrofoam piece,trash,metal,0.8449956178665161
+trash/3179.jpg,Crisp packet,trash,paper,0.5448989272117615
+trash/1969.jpg,Styrofoam piece,trash,metal,0.9022659063339233
+trash/3178.jpg,Crisp packet,trash,metal,0.7935893535614014
+trash/1198.jpg,Crisp packet,trash,paper,0.5017831325531006
+trash/2955.jpg,Styrofoam piece,trash,cardboard,0.9826157093048096
+trash/297.jpg,Cigarette,trash,paper,0.8955822587013245
+trash/3561.jpg,Crisp packet,trash,paper,0.9109042286872864
+trash/2364.jpg,Foam food container,trash,cardboard,0.4024401903152466
+trash/2512.jpg,Crisp packet,trash,paper,0.6333732604980469
+trash/3965.jpg,Styrofoam piece,trash,paper,0.9683000445365906
+trash/845.jpg,Styrofoam piece,trash,metal,0.5772033929824829
+trash/689.jpg,Styrofoam piece,trash,metal,0.514147937297821
+metal/2094.jpg,Metal bottle cap,metal,metal,0.9959471821784973
+metal/228.jpg,Drink can,metal,metal,0.9951463341712952
+metal/128.jpg,Metal lid,metal,metal,0.9854955673217773
+metal/3948.jpg,Drink can,metal,metal,0.9811728596687317
+metal/2256.jpg,Drink can,metal,metal,0.9752147197723389
+metal/1811.jpg,Metal bottle cap,metal,metal,0.9992830157279968
+metal/2538.jpg,Drink can,metal,paper,0.8196038007736206
+metal/3298.jpg,Scrap metal,metal,metal,0.8745557069778442
+metal/60.jpg,Food Can,metal,metal,0.9996138215065002
+metal/3477.jpg,Aluminium foil,metal,metal,0.9989606142044067
+metal/4424.jpg,Drink can,metal,metal,0.9438714981079102
+metal/275.jpg,Aluminium foil,metal,plastic,0.7332373857498169
+metal/3702.jpg,Metal bottle cap,metal,metal,0.9787799119949341
+metal/2269.jpg,Drink can,metal,paper,0.9941532015800476
+metal/152.jpg,Drink can,metal,metal,0.840738832950592
+metal/176.jpg,Drink can,metal,metal,0.45466649532318115
+metal/740.jpg,Scrap metal,metal,metal,0.8263704776763916
+metal/1328.jpg,Drink can,metal,metal,0.5161685347557068
+metal/1673.jpg,Metal bottle cap,metal,metal,0.9452010989189148
+metal/4451.jpg,Drink can,metal,metal,0.9951285123825073
+metal/41.jpg,Metal bottle cap,metal,plastic,0.5091759562492371
+metal/3167.jpg,Drink can,metal,metal,0.8230705261230469
+metal/117.jpg,Food Can,metal,paper,0.764262855052948
+metal/3543.jpg,Aluminium foil,metal,metal,0.986973762512207
+metal/937.jpg,Drink can,metal,metal,0.563852071762085
+plastic/3401.jpg,Clear plastic bottle,plastic,plastic,0.5084532499313354
+plastic/943.jpg,Plastic film,plastic,trash,0.609117865562439
+plastic/4529.jpg,Plastic film,plastic,metal,0.835880696773529
+plastic/4573.jpg,Plastic bottle cap,plastic,metal,0.7406944036483765
+plastic/1352.jpg,Plastic film,plastic,glass,0.6284483671188354
+plastic/2658.jpg,Plastic film,plastic,plastic,0.9123749732971191
+plastic/2223.jpg,Plastic film,plastic,metal,0.5137943029403687
+plastic/3570.jpg,Clear plastic bottle,plastic,metal,0.6577250361442566
+plastic/6.jpg,Clear plastic bottle,plastic,plastic,0.6932507157325745
+plastic/47.jpg,Other plastic bottle,plastic,plastic,0.938913881778717
+plastic/1078.jpg,Other plastic wrapper,plastic,paper,0.9560021162033081
+plastic/2711.jpg,Other plastic wrapper,plastic,paper,0.80622798204422
+plastic/1304.jpg,Other plastic wrapper,plastic,cardboard,0.8375425338745117
+plastic/3810.jpg,Single-use carrier bag,plastic,trash,0.38062283396720886
+plastic/3415.jpg,Disposable food container,plastic,metal,0.9777291417121887
+plastic/768.jpg,Plastic film,plastic,metal,0.7554168105125427
+plastic/3884.jpg,Other plastic wrapper,plastic,plastic,0.5939595103263855
+plastic/1651.jpg,Plastic bottle cap,plastic,trash,0.8843309879302979
+plastic/3151.jpg,Clear plastic bottle,plastic,cardboard,0.5733610987663269
+plastic/3572.jpg,Other plastic wrapper,plastic,paper,0.4873920679092407
+plastic/2579.jpg,Plastic film,plastic,paper,0.5218960046768188
+plastic/1800.jpg,Plastic film,plastic,paper,0.8899661302566528

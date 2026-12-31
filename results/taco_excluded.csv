@@ -1,0 +1,17 @@
+path,label,category,url,license,width,height,bbox,raison
+paper/1337.jpg,paper,Paper bag,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/13/wC559A0lwWPmnR2ZVsRQjMauEHvZJXZ2oPdm0vxP.jpeg,ODBL (c) OpenLitterMap & Contributors,4160,3120,"[661.0, 1437.0, 369.0, 381.0]",plusieurs matières
+plastic/3701.jpg,plastic,Disposable plastic cup,https://img.tacodataset.org/img/46940033065.jpg,non précisée,2448,3264,"[733.0, 889.0, 427.0, 261.0]",plusieurs matières
+paper/2647.jpg,paper,Normal paper,https://img.tacodataset.org/img/47855809301.jpg,non précisée,3264,2448,"[410.0, 1930.0, 210.0, 133.0]",plusieurs objets
+paper/4747.jpg,paper,Normal paper,https://img.tacodataset.org/img/48701151906.jpg,CC,1824,4000,"[524.0, 2223.0, 200.0, 158.0]",plusieurs objets
+cardboard/259.jpg,cardboard,Other carton,https://img.tacodataset.org/img/47066101834.jpg,non précisée,2448,3264,"[1711.0, 1285.0, 736.0, 958.0]",plusieurs objets
+paper/3162.jpg,paper,Normal paper,https://img.tacodataset.org/img/33978899298.jpg,non précisée,2448,3264,"[1475.0, 1322.0, 111.0, 135.0]",non identifiable
+glass/1858.jpg,glass,Broken glass,https://olm-s3.s3.eu-west-1.amazonaws.com/764/C91xwhLziyyte7wRGOSeXFWvZyXqgFjGhtt4Zvr3.jpeg,ODBL (c) OpenLitterMap & Contributors,3024,4032,"[1068.0, 3588.0, 89.0, 145.0]",non identifiable
+glass/392.jpg,glass,Glass bottle,https://img.tacodataset.org/img/48694323672.jpg,CC,4000,1824,"[3440.0, 1678.9999999999998, 134.0, 143.00000000000023]",non identifiable
+cardboard/709.jpg,cardboard,Corrugated carton,https://img.tacodataset.org/img/48694211097.jpg,CC,1824,4000,"[0.0, 0.0, 1811.5068493150686, 3793.75]",non identifiable
+cardboard/687.jpg,cardboard,Corrugated carton,https://img.tacodataset.org/img/48694212567.jpg,CC,4000,1824,"[1329.0, 633.0, 1737.0, 300.0]",non identifiable
+cardboard/3649.jpg,cardboard,Corrugated carton,https://img.tacodataset.org/img/46940016965.jpg,non précisée,6000,4000,"[1617.0, 2224.0, 1048.0, 1774.0]",non identifiable
+trash/743.jpg,trash,Styrofoam piece,https://olm-s3.s3.eu-west-1.amazonaws.com/1048/vPr8VJAbWN8OVFJ7Rrs5t3HElq0tbuhriPVQkpew.jpeg,ODBL (c) OpenLitterMap & Contributors,6000,4000,"[1467.0, 1934.1725, 406.0, 88.55210000000011]",non identifiable
+plastic/1279.jpg,plastic,Plastic film,https://olm-s3.s3.eu-west-1.amazonaws.com/676/zCsy39yWXxtL05ZYqPYICpc0ZTYjSHON7WyqwYVc.jpeg,ODBL (c) OpenLitterMap & Contributors,4000,3000,"[783.0, 1989.0, 174.0, 93.0]",non identifiable
+cardboard/281.jpg,cardboard,Other carton,https://img.tacodataset.org/img/47803377832.jpg,non précisée,2448,3264,"[1479.0, 772.0, 596.0, 328.0]",étiquette fausse
+trash/163.jpg,trash,Food waste,https://img.tacodataset.org/img/46939272735.jpg,non précisée,2448,3264,"[1118.0, 1008.0, 386.0, 380.0]",étiquette fausse
+plastic/932.jpg,plastic,Plastic film,https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/25/k9LpyfVAzuRMxBcZoEwP36TI160wQmYN6PHxJeYB.jpeg,ODBL (c) OpenLitterMap & Contributors,4160,2340,"[1830.0, 575.0, 1523.0, 1208.0]",étiquette fausse
