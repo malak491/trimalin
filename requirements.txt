@@ -3,3 +3,6 @@ pandas
 pillow
 matplotlib
 pytest
+torch
+torchvision
+scikit-learn
