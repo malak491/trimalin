@@ -1,5 +1,6 @@
 """CNN construit de zéro : 4 blocs convolutifs puis un classifieur."""
 from torch import nn
+from torchvision import models
 
 
 def block(c_in, c_out):
@@ -24,3 +25,20 @@ class ScratchCNN(nn.Module):
 
     def forward(self, x):
         return self.classifier(self.features(x))
+
+
+def build_model(name, n_classes=6, pretrained=True):
+    """'scratch' : notre CNN ; 'resnet18' : réseau pré-entraîné sur ImageNet."""
+    if name == "scratch":
+        return ScratchCNN(n_classes)
+    if name == "resnet18":
+        weights = models.ResNet18_Weights.DEFAULT if pretrained else None
+        model = models.resnet18(weights=weights)
+        model.fc = nn.Linear(model.fc.in_features, n_classes)  # nouvelle tête
+        return model
+    raise ValueError(f"Modèle inconnu : {name}")
+
+
+def last_conv_layer(model, name):
+    """Couche observée par Grad-CAM."""
+    return model.features[-1] if name == "scratch" else model.layer4
