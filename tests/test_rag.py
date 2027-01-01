@@ -62,3 +62,21 @@ def test_retriever_ranks_best_first():
 
     chunks = [{"titre": "a", "texte": "métal"}, {"titre": "b", "texte": "verre"}]
     assert Retriever(chunks, embed).search("verre", 1)[0]["titre"] == "b"
+
+
+def test_reranker_reorders():
+    pytest.importorskip("faiss")
+    from src.rag.retriever import Retriever
+
+    chunks = [{"titre": "a", "texte": "verre"}, {"titre": "b", "texte": "métal"}]
+    rerank = lambda pairs: [0.9 if "métal" in text else 0.1 for _, text in pairs]
+    retriever = Retriever(chunks, lambda t: np.ones((len(t), 2)), rerank)
+    assert retriever.search("canette", 1)[0]["titre"] == "b" and retriever.threshold == 0.30
+
+
+def test_hit_needs_document_and_word():
+    from src.rag.evaluate import is_hit
+
+    passage = {"doc": "D14", "texte": "Les canettes vont dans le bac."}
+    assert is_hit(passage, "D13|D14", "canette")
+    assert not is_hit(passage, "D13", "canette") and not is_hit(passage, "D14", "pile")

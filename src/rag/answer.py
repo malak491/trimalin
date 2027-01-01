@@ -2,7 +2,7 @@
 from src.rag.prompts import NOT_FOUND, build_messages
 
 LLM = "Qwen/Qwen2.5-1.5B-Instruct"
-THRESHOLD = 0.80  # valeur de départ : à régler sur des questions de validation
+THRESHOLD = 0.80  # utilisé si la recherche ne fournit pas son propre seuil
 
 
 def load_llm():
@@ -28,8 +28,10 @@ def format_sources(passages):
     return "\n".join(lines)
 
 
-def answer(question, retriever, generate, strategy="zero_shot", k=3, threshold=THRESHOLD):
+def answer(question, retriever, generate, strategy="zero_shot", k=3, threshold=None):
     passages = retriever.search(question, k)
+    if threshold is None:
+        threshold = getattr(retriever, "threshold", THRESHOLD)
     if not passages or passages[0]["score"] < threshold:
         return {"answer": NOT_FOUND, "sources": "", "passages": passages}
     text = generate(build_messages(question, passages, strategy))
