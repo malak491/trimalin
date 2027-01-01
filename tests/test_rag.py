@@ -71,7 +71,7 @@ def test_reranker_reorders():
     chunks = [{"titre": "a", "texte": "verre"}, {"titre": "b", "texte": "métal"}]
     rerank = lambda pairs: [0.9 if "métal" in text else 0.1 for _, text in pairs]
     retriever = Retriever(chunks, lambda t: np.ones((len(t), 2)), rerank)
-    assert retriever.search("canette", 1)[0]["titre"] == "b" and retriever.threshold == 0.30
+    assert retriever.search("canette", 1)[0]["titre"] == "b" and retriever.threshold == 0.05
 
 
 def test_hit_needs_document_and_word():
@@ -80,3 +80,19 @@ def test_hit_needs_document_and_word():
     passage = {"doc": "D14", "texte": "Les canettes vont dans le bac."}
     assert is_hit(passage, "D13|D14", "canette")
     assert not is_hit(passage, "D13", "canette") and not is_hit(passage, "D14", "pile")
+
+
+def test_keywords_rescue_a_passage_missed_by_vectors():
+    pytest.importorskip("faiss")
+    from src.rag.retriever import Retriever
+
+    chunks = [{"titre": "t", "texte": "autre chose"} for _ in range(5)]
+    chunks.append({"titre": "t", "texte": "Les canettes vont dans le bac de tri."})
+
+    def embed(texts):  # la recherche par sens classe le bon passage dernier
+        return np.array([[0.0, 1.0] if "canette" in t and t.startswith("passage") else [1.0, 0.0]
+                         for t in texts])
+
+    rerank = lambda pairs: [0.9 if "canette" in text else 0.1 for _, text in pairs]
+    retriever = Retriever(chunks, embed, rerank, pool=2)
+    assert "canettes" in retriever.search("Où jeter une canette ?", 1)[0]["texte"]
