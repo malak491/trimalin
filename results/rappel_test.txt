@@ -1,0 +1,17 @@
+
+=== Recherche simple ===
+Rappel@5 : 0.85 (34/40)
+Scores dans le corpus  : min 0.840  médiane 0.875
+Scores hors du corpus  : max nan  médiane nan
+manqué : Que faire d'un tube de dentifrice vide ? -> D27 D27 D27 D27 D27
+manqué : Où jeter une brosse à dents ? -> D24 D27 D27 D27 D27
+manqué : Où jeter des magazines ? -> D06 D27 D27 D08 D06
+manqué : Un aérosol anti-moustiques va-t-il dans le bac jaune ? -> D20 D19 D22 D27 D17
+manqué : Où jeter de l'huile de moteur ? -> D27 D27 D27 D25 D27
+manqué : Selon la loi marocaine 28-00, qu'est-ce qu'un déchet ? -> D01 D01 D01 D01 D01
+
+=== Avec reranker ===
+Rappel@5 : 0.97 (39/40)
+Scores dans le corpus  : min 0.031  médiane 0.939
+Scores hors du corpus  : max nan  médiane nan
+manqué : Que faire d'un produit chimique dont je ne me sers plus ? -> D19 D19 D24 D09 D24
