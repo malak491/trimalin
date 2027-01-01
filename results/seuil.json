@@ -1,0 +1,7 @@
+{
+  "seuil": 0.7431,
+  "regle": "95 % des bonnes réponses de validation passent",
+  "images_validation": 380,
+  "signalees_parmi_bonnes": 0.051,
+  "signalees_parmi_erreurs": 0.654
+}
