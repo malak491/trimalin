@@ -6,3 +6,8 @@ pytest
 torch
 torchvision
 scikit-learn
+pypdf
+beautifulsoup4
+faiss-cpu
+sentence-transformers
+transformers
